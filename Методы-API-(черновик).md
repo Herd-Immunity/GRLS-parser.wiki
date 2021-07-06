@@ -1,10 +1,10 @@
 # Список методов
 ### _**Уточнить нужна ли пагинация?**_
 
-1. [GetInfections](##GetInfections)
-2. [GetRestrictions](##GetRestrictions)
-3. [GetVaccinesList](##GetVaccinesList)
-4. [GetVaccineById](##GetVaccineById)
+1. [GetInfections](#GetInfections)
+2. [GetRestrictions](#GetRestrictions)
+3. [GetVaccinesList](#GetVaccinesList)
+4. [GetVaccineById](#GetVaccineById)
 
 ## **GetInfections**
 ----
