@@ -1,2 +1,237 @@
 # Список методов
+### _**Уточнить нужна ли пагинация?**_
+
+## **GetInfections**
+----
+  Возвращает список всех инфекций.
+
+* **URL**
+
+  /GetInfections
+
+* **Method:**
+
+  `GET`
+  
+*  **URL Params**
+
+  None
+
+* **Data Params**
+
+  None
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** 
+```javascript
+{
+    [{
+            id: 1,
+            name: "столбняк",
+            sortOrder: 1
+        }, {
+            id: 2,
+            name: "дифтерия",
+            sortOrder: 2
+        }
+    ]
+}
+```
+ 
+* **Error Response:**
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "Endpoint does not exist" }`
+
+* **Sample Call:**
+
+  ```javascript
+    $.ajax({
+      url: "/GetInfections",
+      dataType: "json",
+      type : "GET",
+      success : function(r) {
+        console.log(r);
+      }
+    });
+  ```
+
+
+## **GetRestrictions**
+----
+  Возвращает список всех противопоказаний.
+
+* **URL**
+
+  /GetRestrictions
+
+* **Method:**
+
+  `GET`
+  
+*  **URL Params**
+
+  None
+
+* **Data Params**
+
+  None
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** 
+```javascript
+{
+    [{
+            id: 1,
+            name: "аллергия",
+            sortOrder: 1
+        }, {
+            id: 2,
+            name: "беременность",
+            sortOrder: 2
+        }
+    ]
+}
+```
+ 
+* **Error Response:**
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "Endpoint does not exist" }`
+
+* **Sample Call:**
+
+  ```javascript
+    $.ajax({
+      url: "/GetRestrictions",
+      dataType: "json",
+      type : "GET",
+      success : function(r) {
+        console.log(r);
+      }
+    });
+  ```
+
+## **GetVaccinesList**
+----
+  Возвращает список мета-объектов всех вакцин 
+
+* **URL**
+
+  /GetVaccinesList
+
+* **Method:**
+
+  `GET`
+  
+*  **URL Params**
+
+  None
+
+* **Data Params**
+
+  None
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** 
+```javascript
+{
+    [{
+            id: 1,
+            name: "ЭпиВакКорона",
+			infectionId: 1,
+			injectionType: "intramuscular"
+            restrictions: [1,2,3],
+			ageRestrictions: (18,60)
+        }, {
+            id: 2,
+            name: "Спутник V",
+            infectionId: 2,
+			injectionType: "intramuscular"
+            restrictions: [2,3],
+			ageRestrictions: (18,60)
+        }
+    ]
+}
+```
+ 
+* **Error Response:**
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "Endpoint does not exist" }`
+
+* **Sample Call:**
+
+  ```javascript
+    $.ajax({
+      url: "/GetVaccinesList",
+      dataType: "json",
+      type : "GET",
+      success : function(r) {
+        console.log(r);
+      }
+    });
+  ```
+
+## **GetVaccine**
+----
+  Возвращает полный объект вакцины
+
+* **URL**
+
+  /GetVaccine
+
+* **Method:**
+
+  `GET`
+  
+*  **URL Params**
+
+  None
+
+* **Data Params**
+
+  None
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** 
+```javascript
+{
+            id: 1,
+            name: "ЭпиВакКорона",
+			infectionId: 1,
+			injectionType: "intramuscular"
+            restrictions: [1,2,3],
+			ageRestrictions: (18,60),
+			description: "Наша замечательная вакцина лучше всех",
+			pictureIds: [1,2,3]
+        }
+```
+ 
+* **Error Response:**
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "Endpoint does not exist" }`
+
+* **Sample Call:**
+
+  ```javascript
+    $.ajax({
+      url: "/GetVaccine",
+      dataType: "json",
+      type : "GET",
+      success : function(r) {
+        console.log(r);
+      }
+    });
+  ```
+
 
