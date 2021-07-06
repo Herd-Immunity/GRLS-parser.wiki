@@ -1,6 +1,6 @@
-# Список методов
-### _**Уточнить нужна ли пагинация?**_
+# API
 
+# Доступные методы:
 1. [GetInfections](#GetInfections)
 2. [GetRestrictions](#GetRestrictions)
 3. [GetVaccinesList](#GetVaccinesList)
@@ -242,3 +242,4 @@
   ```
 
 
+### _**Уточнить нужна ли пагинация?**_
