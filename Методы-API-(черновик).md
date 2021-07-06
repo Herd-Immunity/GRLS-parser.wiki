@@ -1,6 +1,11 @@
 # Список методов
 ### _**Уточнить нужна ли пагинация?**_
 
+1. [GetInfections](##GetInfections)
+2. [GetRestrictions](##GetRestrictions)
+3. [GetVaccinesList](##GetVaccinesList)
+4. [GetVaccineById](##GetVaccineById)
+
 ## **GetInfections**
 ----
   Возвращает список всех инфекций.
@@ -185,7 +190,7 @@
 
 * **URL**
 
-  /GetVaccine
+  /GetVaccine?id=1
 
 * **Method:**
 
@@ -193,7 +198,9 @@
   
 *  **URL Params**
 
-  None
+   **Required:**
+ 
+   `id=[integer]` идентификатор вакцины
 
 * **Data Params**
 
@@ -225,7 +232,7 @@
 
   ```javascript
     $.ajax({
-      url: "/GetVaccine",
+      url: "/GetVaccine?id=1",
       dataType: "json",
       type : "GET",
       success : function(r) {
