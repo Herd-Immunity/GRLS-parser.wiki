@@ -35,10 +35,12 @@
     [{
             id: 1,
             name: "столбняк",
+            amount: 15,
             sortOrder: 1
         }, {
             id: 2,
             name: "дифтерия",
+            amount: 13,
             sortOrder: 2
         }
     ]
