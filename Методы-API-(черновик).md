@@ -153,14 +153,14 @@
 			infectionId: 1,
 			injectionType: "intramuscular"
             restrictions: [1,2,3],
-			ageRestrictions: (18,60)
+			ageRestrictions: ("18","60")
         }, {
             id: 2,
             name: "Спутник V",
             infectionId: 2,
 			injectionType: "intramuscular"
             restrictions: [2,3],
-			ageRestrictions: (18,60)
+			ageRestrictions: ("18","60")
         }
     ]
 }
@@ -217,7 +217,7 @@
 			infectionId: 1,
 			injectionType: "intramuscular"
             restrictions: [1,2,3],
-			ageRestrictions: (18,60),
+			ageRestrictions: ("18","60"),
 			description: "Наша замечательная вакцина лучше всех",
 			pictureIds: [1,2,3]
         }
